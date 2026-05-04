@@ -1,0 +1,2 @@
+﻿WARNING: DeepFace/TensorFlow not found or incompatible with this Python version. Using Simulation Mode.
+System check identified no issues (0 silenced).

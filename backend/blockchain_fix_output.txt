@@ -1,0 +1,47 @@
+﻿============================================================
+MEDICAL REPORTS - CURRENT STATE
+============================================================
+
+[ID:1] clinical observation
+  File path : medical_reports/dummy_prescription_1.pdf
+  Exists    : True
+  is_anchored: True
+  file_hash : 11f05013be7f49392b5a14029461840baec7c6384d5d163a236d5fff7f502096
+  tx_hash   : 0xba1bbc1e1efb64af474c6fc89df1dd4202751c93b97c917d750a8f9785c99448
+
+[ID:2] REPORT
+  File path : medical_reports/swarresume.pdf
+  Exists    : True
+  is_anchored: True
+  file_hash : c6d688e3dda47ba00fe74064789df27b6fb1709225660948fee3e3069697ee4e
+  tx_hash   : 0x0505f86d7d7f56b3c906b32abe69ef89c9a14246
+
+[ID:3] CLINICAL REPORTS
+  File path : medical_reports/dummy_prescription_1_C9zWDse.pdf
+  Exists    : True
+  is_anchored: True
+  file_hash : 11f05013be7f49392b5a14029461840baec7c6384d5d163a236d5fff7f502096
+  tx_hash   : 0x357f0bae113fc493ed35a07df43f0cd6beaacf8d4933a928b6325642bf05daa5
+
+[ID:4] SURGERY REPORTS
+  File path : medical_reports/dummy_prescription.pdf
+  Exists    : True
+  is_anchored: True
+  file_hash : 11f05013be7f49392b5a14029461840baec7c6384d5d163a236d5fff7f502096
+  tx_hash   : 0x11f05013be7f49392b5a14029461840baec7c638
+
+============================================================
+FIXING: Re-computing hashes for all existing reports...
+============================================================
+[FIXED] ID:1 | clinical observation
+  SHA-256: 11f05013be7f49392b5a14029461840baec7c6384d5d163a236d5fff7f502096
+  TX Hash: 0xba1bbc1e1efb64af474c6fc89df1dd4202751c93b97c917d750a8f9785c99448
+[FIXED] ID:2 | REPORT
+  SHA-256: c6d688e3dda47ba00fe74064789df27b6fb1709225660948fee3e3069697ee4e
+  TX Hash: 0x0505f86d7d7f56b3c906b32abe69ef89c9a14246
+[FIXED] ID:3 | CLINICAL REPORTS
+  SHA-256: 11f05013be7f49392b5a14029461840baec7c6384d5d163a236d5fff7f502096
+  TX Hash: 0x357f0bae113fc493ed35a07df43f0cd6beaacf8d4933a928b6325642bf05daa5
+[FIXED] ID:4 | SURGERY REPORTS
+  SHA-256: 11f05013be7f49392b5a14029461840baec7c6384d5d163a236d5fff7f502096
+  TX Hash: 0x11f05013be7f49392b5a14029461840baec7c638

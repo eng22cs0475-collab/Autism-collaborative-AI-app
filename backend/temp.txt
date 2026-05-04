@@ -1,0 +1,1 @@
+[{"icon": "\ud83d\udd01", "message": "Repetition detected. Let's try to say it just once!"}, {"icon": "\ud83d\udd0a", "message": "Low Volume. Try to speak a bit louder for the microphone!"}]

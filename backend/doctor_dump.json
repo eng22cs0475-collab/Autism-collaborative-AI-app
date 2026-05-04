@@ -1,0 +1,32 @@
+[
+    {
+        "id": 5,
+        "user_id": 10,
+        "user__username": "abhay1@gmail.com"
+    },
+    {
+        "id": 3,
+        "user_id": 8,
+        "user__username": "abhay@gmail.com"
+    },
+    {
+        "id": 6,
+        "user_id": 11,
+        "user__username": "ajay@gmail.com"
+    },
+    {
+        "id": 1,
+        "user_id": 2,
+        "user__username": "finaldoctor@gmail.com"
+    },
+    {
+        "id": 4,
+        "user_id": 9,
+        "user__username": "rep_test@gmail.com"
+    },
+    {
+        "id": 2,
+        "user_id": 6,
+        "user__username": "swar@gmail.com"
+    }
+]

@@ -1,0 +1,30 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('doctor-patients/', views.DoctorPatientsView.as_view(), name='doctor-patients'),
+    path('emotion-session/', views.EmotionSessionView.as_view(), name='emotion-session'),
+    path('emotion-attempt/', views.EmotionAttemptView.as_view(), name='emotion-attempt'),
+    path('parent-tasks/', views.PatientParentTasksView.as_view(), name='patient-parent-tasks'),
+    path('quote-of-the-day/', views.QuoteOfTheDayView.as_view(), name='quote-of-the-day'),
+    path('<int:pk>/', views.PatientDetailView.as_view(), name='patient-detail'),
+    path('<int:patient_id>/update-recommendations/', views.RecommendationUpdateView.as_view(), name='update-recommendations'),
+    path('<int:patient_id>/update-severe-symptoms/', views.SevereSymptomUpdateView.as_view(), name='update-severe-symptoms'),
+    path('<int:patient_id>/emotion-sessions/', views.EmotionSessionListView.as_view(), name='emotion-sessions-list'),
+    path('<int:patient_id>/progress-reports/', views.PatientProgressReportView.as_view(), name='patient-progress-reports'),
+    path('<int:patient_id>/medical-reports/', views.MedicalReportView.as_view(), name='medical-reports'),
+    path('<int:patient_id>/messages/', views.DoctorMessageView.as_view(), name='patient-messages'),
+    path('messages/', views.DoctorMessageView.as_view(), name='my-messages'),
+    path('doctor/<int:doctor_id>/', views.DoctorPatientsView.as_view(), name='doctor-specific-patients'),
+    path('manage-slots/', views.DoctorAvailabilityView.as_view(), name='manage-slots'),
+    path('manage-slots/<int:slot_id>/', views.DoctorAvailabilityView.as_view(), name='delete-slot'),
+    path('available-slots/', views.PatientAvailableSlotsView.as_view(), name='available-slots'),
+    path('initiate-payment/', views.InitiatePaymentView.as_view(), name='initiate-payment'),
+    path('verify-payment/', views.VerifyPaymentView.as_view(), name='verify-payment'),
+    path('appointments/', views.AppointmentListView.as_view(), name='appointments'),
+    path('<int:patient_id>/chat/', views.ChatMessageView.as_view(), name='chat-messages'),
+    path('my-child/', views.ParentChildInfoView.as_view(), name='my-child'),
+    path('my-reports/', views.MyReportsView.as_view(), name='my-reports'),
+    path('upload-report/', views.UploadReportView.as_view(), name='upload-report'),
+    path('knowledge-fact/', views.KnowledgeFactView.as_view(), name='knowledge-fact'),
+]

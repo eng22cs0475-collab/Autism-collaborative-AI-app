@@ -1,0 +1,106 @@
+[
+    {
+        "id": 1,
+        "username": "admin@gmail.com",
+        "is_doctor": false,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": true
+    },
+    {
+        "id": 2,
+        "username": "finaldoctor@gmail.com",
+        "is_doctor": true,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 3,
+        "username": "jane.parent@gmail.com",
+        "is_doctor": false,
+        "is_parent": true,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 4,
+        "username": "PAT-001@patient.local",
+        "is_doctor": false,
+        "is_parent": false,
+        "is_patient": true,
+        "is_staff": false
+    },
+    {
+        "id": 5,
+        "username": "admin",
+        "is_doctor": false,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": true
+    },
+    {
+        "id": 6,
+        "username": "swar@gmail.com",
+        "is_doctor": true,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 7,
+        "username": "testparent@gmail.com",
+        "is_doctor": false,
+        "is_parent": true,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 8,
+        "username": "abhay@gmail.com",
+        "is_doctor": true,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 9,
+        "username": "rep_test@gmail.com",
+        "is_doctor": true,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 10,
+        "username": "abhay1@gmail.com",
+        "is_doctor": true,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 11,
+        "username": "ajay@gmail.com",
+        "is_doctor": true,
+        "is_parent": false,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 14,
+        "username": "disha@gmail.com",
+        "is_doctor": false,
+        "is_parent": true,
+        "is_patient": false,
+        "is_staff": false
+    },
+    {
+        "id": 15,
+        "username": "EPT555@patient.local",
+        "is_doctor": false,
+        "is_parent": false,
+        "is_patient": true,
+        "is_staff": false
+    }
+]

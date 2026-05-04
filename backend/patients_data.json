@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "user": 4,
+    "username": "PAT-001@patient.local",
+    "full_name": "Tommy Smith",
+    "age": 8,
+    "city": "New York",
+    "hospital": "Central Autism Clinic",
+    "supervising_doctor": "Dr. Final Test",
+    "is_approved": true
+  }
+]
